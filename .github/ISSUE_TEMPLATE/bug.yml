@@ -1,0 +1,72 @@
+name: Bug report
+description: Something in alt-tabr doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Please search [existing issues](../issues) first, and don't include your license key.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: |
+        1. Held ⌘ and tapped Tab with two Safari windows open
+        2. Expected both windows in the list
+        3. Only one appeared
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: alt-tabr version
+      description: alt-tabr menu → About alt-tabr.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Apple menu → About This Mac.
+      placeholder: "macOS 26.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: mac
+    attributes:
+      label: Mac
+      description: 'Apple menu → About This Mac. "Chip: Apple M…" means Apple silicon; "Processor: Intel" means Intel.'
+      options:
+        - Apple silicon
+        - Intel
+    validations:
+      required: true
+  - type: dropdown
+    id: style
+    attributes:
+      label: Switcher style
+      options:
+        - Notch island
+        - Carousel
+        - Liquid Glass
+        - Not related to a style
+    validations:
+      required: true
+  - type: dropdown
+    id: shortcut
+    attributes:
+      label: Shortcut
+      options:
+        - Command+Tab
+        - Option+Tab
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots, screen recordings, which apps were involved, or whether it happens every time.
+    validations:
+      required: false

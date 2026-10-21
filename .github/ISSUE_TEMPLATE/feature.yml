@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest something alt-tabr should do.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search [existing requests](../issues?q=is%3Aissue+label%3Aenhancement) first. If yours is there, add a 👍 to it instead; the most-requested features get built first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The situation or annoyance, in your own words. This matters more than the exact solution.
+      placeholder: When I switch between two monitors, I want…
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like alt-tabr to do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: How do you handle it today?
+      description: A workaround, another app, or a setting you've tried.
+    validations:
+      required: false
